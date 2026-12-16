@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/PadelPunto/watch-zepp#-get-it-on-your-watch"><img src="https://img.shields.io/badge/Watch%20app-in%20the%20Zepp%20App%20Store-d4f53c?labelColor=23272c&style=for-the-badge" alt="Watch app: in the Zepp App Store"></a>
-  <img src="https://img.shields.io/badge/Tablet%20scoreboard-coming%20soon-8b949e?labelColor=23272c&style=for-the-badge" alt="Tablet scoreboard: coming soon">
+  <a href="https://github.com/PadelPunto/app-android/releases/latest"><img src="https://img.shields.io/badge/Tablet%20scoreboard-free%20for%20Android-d4f53c?labelColor=23272c&style=for-the-badge" alt="Tablet scoreboard: free for Android"></a>
   <a href="https://github.com/PadelPunto/watch-zepp/blob/main/LICENSE"><img src="https://img.shields.io/badge/free-open%20source-d4f53c?labelColor=23272c&style=for-the-badge" alt="Free and open source"></a>
 </p>
 
@@ -47,14 +47,16 @@
       <img src="images/arena.png" alt="Padel Punto Panel on a tablet, Arena design" width="360">
     </td>
     <td valign="top">
-      <p><b>Coming soon</b> for Android tablets<br>
-      <sub>being tested at the court right now</sub></p>
+      <p><b>Available now</b> for Android tablets and phones<br>
+      <sub>Android 8 or newer · needs Padel Punto 2.0.0 on the watch</sub></p>
       <ul>
         <li><b>Everyone sees the score:</b> big and live at the court</li>
         <li><b>Two designs:</b> Arena and Court</li>
         <li><b>Pair once,</b> then the watch connects by itself at every match</li>
         <li><b>The watch stays the boss:</b> if the tablet is gone, nothing changes</li>
       </ul>
+      <p><b>Get it:</b> download the APK from the latest release<br>
+      <a href="https://github.com/PadelPunto/app-android">All features and the code →</a></p>
     </td>
   </tr>
 </table>
@@ -75,8 +77,8 @@ Every device gets its own repository, and all of them speak the same Bluetooth L
 | Repository | What it is |
 |---|---|
 | **[watch-zepp](https://github.com/PadelPunto/watch-zepp)** | Padel Punto for Amazfit watches (Zepp OS) |
-| **app-android** · coming soon | Padel Punto Panel, the tablet scoreboard for Android |
-| **protocol** · coming soon | The Bluetooth LE protocol between the devices |
+| **[app-android](https://github.com/PadelPunto/app-android)** | Padel Punto Panel, the tablet scoreboard for Android |
+| **[protocol](https://github.com/PadelPunto/protocol)** | The Bluetooth LE protocol between the devices |
 
 Ideas for later: more watches (`watch-wearos`, `watch-garmin`), a clicker at the court (`clicker-…`), more on Android.
 

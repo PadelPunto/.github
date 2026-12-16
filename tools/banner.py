@@ -18,8 +18,8 @@ spec = importlib.util.spec_from_file_location('panel_art', os.path.join(BASE, 'P
 panel = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(panel)
 
-# The tablet app is not released yet: the pictures say "coming soon". Set to False with Padel Punto 2.0.
-SOON = True
+# True draws "coming soon" on the tablet (before Padel Punto 2.0.0 was out).
+SOON = False
 
 
 def pill(img, cx, cy, text, size=19, angle=0):
