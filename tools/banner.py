@@ -74,7 +74,7 @@ def banner():
     w = Image.open(panel.WATCH).convert('RGBA')
     w = w.resize((round(w.width * 0.47), round(w.height * 0.47)), Image.LANCZOS)
     panel.place(img, w, 640, 336, angle=7)
-    panel.signal(img, 862, 368)
+    panel.signal(img, 876, 368)
     if SOON:
         pill(img, 1120, 112, 'COMING SOON', 22, angle=-4)
     return img.convert('RGB')
