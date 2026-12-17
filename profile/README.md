@@ -87,6 +87,6 @@ Ideas for later: more watches (`watch-wearos`, `watch-garmin`), a clicker at the
 ---
 
 <p align="center">
-  Questions or feedback? <a href="mailto:padelpunto@mailbox.org">padelpunto@mailbox.org</a><br>
+  Questions or feedback? <a href="mailto:padel.punto.app@gmail.com">padel.punto.app@gmail.com</a><br>
   <sub>Made by Toni &amp; Claude AI · Free &amp; open source (GPL-3.0)</sub>
 </p>
