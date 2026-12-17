@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://padelpunto.github.io"><img src="https://img.shields.io/badge/website-padelpunto.github.io-d4f53c?labelColor=23272c&style=for-the-badge" alt="Website: padelpunto.github.io"></a>
   <a href="https://github.com/PadelPunto/watch-zepp#-get-it-on-your-watch"><img src="https://img.shields.io/badge/Watch%20app-in%20the%20Zepp%20App%20Store-d4f53c?labelColor=23272c&style=for-the-badge" alt="Watch app: in the Zepp App Store"></a>
   <a href="https://github.com/PadelPunto/app-android/releases/latest"><img src="https://img.shields.io/badge/Tablet%20scoreboard-free%20for%20Android-d4f53c?labelColor=23272c&style=for-the-badge" alt="Tablet scoreboard: free for Android"></a>
   <a href="https://github.com/PadelPunto/watch-zepp/blob/main/LICENSE"><img src="https://img.shields.io/badge/free-open%20source-d4f53c?labelColor=23272c&style=for-the-badge" alt="Free and open source"></a>
@@ -34,7 +35,7 @@
         <li><b>On its own:</b> no phone, no internet, no account</li>
       </ul>
       <p><b>Get it:</b> Zepp app → your watch → App Store<br>
-      <a href="https://github.com/PadelPunto/watch-zepp">All features and the code →</a></p>
+      <a href="https://padelpunto.github.io/help/first-steps.html">First steps →</a> · <a href="https://github.com/PadelPunto/watch-zepp">All features and the code →</a></p>
     </td>
   </tr>
 </table>
@@ -56,7 +57,7 @@
         <li><b>The watch stays the boss:</b> if the tablet is gone, nothing changes</li>
       </ul>
       <p><b>Get it:</b> download the APK from the latest release<br>
-      <a href="https://github.com/PadelPunto/app-android">All features and the code →</a></p>
+      <a href="https://padelpunto.github.io/help/panel.html">Set up Panel →</a> · <a href="https://github.com/PadelPunto/app-android">All features and the code →</a></p>
     </td>
   </tr>
 </table>
@@ -87,6 +88,7 @@ Ideas for later: more watches (`watch-wearos`, `watch-garmin`), a clicker at the
 ---
 
 <p align="center">
+  Guides and answers: <a href="https://padelpunto.github.io/help/faq.html">padelpunto.github.io</a><br>
   Questions or feedback? <a href="mailto:padel.punto.app@gmail.com">padel.punto.app@gmail.com</a><br>
   <sub>Made by PP-Team · Free &amp; open source (GPL-3.0)</sub>
 </p>
