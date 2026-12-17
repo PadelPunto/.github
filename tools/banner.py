@@ -3,16 +3,21 @@
 # from the same pieces as the app banners. Needs the repos next to this
 # one: ../Uhr (logo, fonts, court lines, watch picture) and ../Panel (tablet frame and screenshot).
 # Usage: python3 tools/banner.py
+#
+# (editor check: Pillow has no exact types, and some imports come from the repos next to this one)
+# pyright: standard, reportArgumentType=false, reportAttributeAccessIssue=false, reportMissingImports=false, reportOptionalMemberAccess=false
+
 import importlib.util
 import os
 import sys
+
 from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 BASE = os.path.normpath(os.path.join(ROOT, '..'))
 sys.path.insert(0, os.path.join(BASE, 'Uhr', 'tools'))
-from logo import logo  # noqa: E402
-from readme_art import font, court, BG, MUTED, BALL, WHITE  # noqa: E402
+from logo import logo
+from readme_art import BALL, BG, MUTED, WHITE, court, font
 
 spec = importlib.util.spec_from_file_location('panel_art', os.path.join(BASE, 'Panel', 'tools', 'readme_art.py'))
 panel = importlib.util.module_from_spec(spec)

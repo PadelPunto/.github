@@ -75,7 +75,7 @@
 Every device gets its own repository, and all of them speak the same Bluetooth LE protocol.
 
 | Repository | What it is |
-|---|---|
+| --- | --- |
 | **[watch-zepp](https://github.com/PadelPunto/watch-zepp)** | Padel Punto for Amazfit watches (Zepp OS) |
 | **[app-android](https://github.com/PadelPunto/app-android)** | Padel Punto Panel, the tablet scoreboard for Android |
 | **[protocol](https://github.com/PadelPunto/protocol)** | The Bluetooth LE protocol between the devices |
